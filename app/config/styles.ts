@@ -1,0 +1,65 @@
+const AppStyles = {
+  color: {
+    COLOR_PRIMARY: '#FF382B',
+
+    COLOR_PRIMARY_GRADIENT_1: '#FA5248',
+    COLOR_PRIMARY_GRADIENT_2: '#F42F59',
+    COLOR_PRIMARY_GRADIENT_3: '#FF392F',
+
+    COLOR_SECONDARY: '#003464',
+
+    //social
+    COLOR_FACEBOOK: '#1877F2',
+
+    //Text
+    COLOR_TEXT_PRIMARY: '#0D0E10',
+    COLOR_TEXT_WHITE: '#F8FAFA',
+    COLOR_TEXT_BUTTON: '#4F5052',
+    COLOR_TEXT_GRAY: '#777777',
+
+    //Common
+    COLOR_BLACK: '#000000',
+    COLOR_WHITE: '#ffffff',
+    COLOR_RED: '#FF000F',
+    COLOR_GREEN: '#34A853',
+    COLOR_LIGHT_GRAY: '#F2F2F2',
+    COLOR_LIGHT_BG: '#F0F0F0',
+    COLOR_DISABLE: '#C7C7CC',
+    COLOR_CAUTION: '#DC582A',
+
+    //Dialog
+    COLOR_DIALOG_RED: '#FF382B',
+
+    //Toast
+    COLOR_TOAST_SUCCESS_PRIMARY: '#81C983',
+    COLOR_TOAST_SUCCESS_SECONDARY: '#E6F4E7',
+
+    COLOR_TOAST_ERROR_PRIMARY: '#F76161',
+    COLOR_TOAST_ERROR_SECONDARY: '#FFE6DF',
+
+    COLOR_TOAST_WARNING_PRIMARY: '#FFB744',
+    COLOR_TOAST_WARNING_SECONDARY: '#FFF1DC',
+
+    COLOR_TOAST_INFO_PRIMARY: '#5EA9ED',
+    COLOR_TOAST_INFO_SECONDARY: '#E0EEFB',
+
+    //Input
+    COLOR_INPUT_BG: '#F2F2F7',
+    COLOR_INPUT_HINT: '#818283',
+    COLOR_INPUT_BORDER: '#E5E5E5',
+  },
+  font: {
+    FONT_REGULAR: 'Geist-Regular',
+    FONT_LIGHT: 'Geist-Light',
+    FONT_THIN: 'Geist-Thin',
+    FONT_BOLD: 'Geist-Bold',
+    FONT_SEMIBOLD: 'Geist-SemiBold',
+    FONT_BLACK: 'Geist-Black',
+    FONT_MEDIUM: 'Geist-Medium',
+    FONT_ULTRA_BLACK: 'Geist-UltraBlack',
+    FONT_ULTRA_LIGHT: 'Geist-UltraLight',
+  },
+  size: {},
+};
+
+export default AppStyles;

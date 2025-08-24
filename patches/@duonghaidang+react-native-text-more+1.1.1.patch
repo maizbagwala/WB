@@ -1,0 +1,56 @@
+diff --git a/node_modules/@duonghaidang/react-native-text-more/index.tsx b/node_modules/@duonghaidang/react-native-text-more/index.tsx
+index c210d41..308e096 100644
+--- a/node_modules/@duonghaidang/react-native-text-more/index.tsx
++++ b/node_modules/@duonghaidang/react-native-text-more/index.tsx
+@@ -1,13 +1,6 @@
+-import React, { memo, useCallback, useRef, useState } from "react";
+-import {
+-  LayoutChangeEvent,
+-  StyleProp,
+-  StyleSheet,
+-  Text,
+-  TextProps,
+-  TextStyle,
+-  View,
+-} from "react-native";
++import React, {memo, useCallback, useRef, useState} from 'react';
++import {LayoutChangeEvent, StyleProp, StyleSheet, Text, TextProps, TextStyle, View} from 'react-native';
++
+ export interface TextMoreProps extends TextProps {
+   children: string;
+   numberOfLines?: number;
+@@ -73,8 +66,8 @@ const TextMore = memo((props: TextMoreProps) => {
+     };
+     if (renderMore) return renderMore(onPress);
+     return (
+-      <Text onPress={onPress} style={styles.text}>
+-        {titleMore || "See more"}
++      <Text onPress={onPress} style={[styles.text, props.styleTextMore]}>
++        {titleMore || 'See more'}
+       </Text>
+     );
+   }, [renderMore, setFullHeight, showLess, showMore, titleMore]);
+@@ -86,8 +79,8 @@ const TextMore = memo((props: TextMoreProps) => {
+     };
+     if (renderLess) return renderLess(onPress);
+     return (
+-      <Text onPress={onPress} style={styles.text}>
+-        {titleLess || "See less"}
++      <Text onPress={onPress} style={[styles.text, props.styleTextLess]}>
++        {titleLess || 'See less'}
+       </Text>
+     );
+   }, [renderLess, setLimitHeight, showLess, titleLess]);
+@@ -135,10 +128,10 @@ const styles = StyleSheet.create({
+   text: {
+     fontSize: 15,
+     marginTop: 2,
+-    color: "#5F94F3",
++    color: '#5F94F3',
+   },
+   fullText: {
+-    position: "absolute",
++    position: 'absolute',
+     opacity: 0,
+   },
+ });

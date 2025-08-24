@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>792512002911-f1f35jplrloa0l5b8v271t90k5ph7dk3.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDdj_yEpfaZZmsIjeguwvU_UsKhrs67y6Y</string>
+	<key>GCM_SENDER_ID</key>
+	<string>792512002911</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.whatsbanned</string>
+	<key>PROJECT_ID</key>
+	<string>whatsbanned-d551e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>whatsbanned-d551e.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:792512002911:ios:212e2c9ac485676af654ea</string>
+</dict>
+</plist>

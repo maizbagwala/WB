@@ -1,0 +1,28 @@
+diff --git a/node_modules/react-native-element-dropdown/src/components/Dropdown/index.tsx b/node_modules/react-native-element-dropdown/src/components/Dropdown/index.tsx
+index db976f5..12fd80d 100644
+--- a/node_modules/react-native-element-dropdown/src/components/Dropdown/index.tsx
++++ b/node_modules/react-native-element-dropdown/src/components/Dropdown/index.tsx
+@@ -492,6 +492,7 @@ const DropdownComponent: <T>(
+           >
+             <View
+               style={StyleSheet.flatten([
++                styles.item,
+                 itemContainerStyle,
+                 selected && {
+                   backgroundColor: activeColor,
+@@ -501,7 +502,6 @@ const DropdownComponent: <T>(
+               {renderItem ? (
+                 renderItem(item, selected)
+               ) : (
+-                <View style={styles.item}>
+                   <Text
+                     style={StyleSheet.flatten([
+                       styles.textItem,
+@@ -511,7 +511,6 @@ const DropdownComponent: <T>(
+                   >
+                     {_get(item, labelField)}
+                   </Text>
+-                </View>
+               )}
+             </View>
+           </TouchableHighlight>

@@ -1,0 +1,45 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "app/assets/fonts/Geist-Black.otf",
+      "sha1": "7a7ccd1a12c44a0b3b57763f0a6f6d5d814901aa"
+    },
+    {
+      "path": "app/assets/fonts/Geist-Bold.otf",
+      "sha1": "f7b2ca29919fc59f05e1b0a351d278086064a1d0"
+    },
+    {
+      "path": "app/assets/fonts/Geist-Light.otf",
+      "sha1": "3a3be25aaa380f1962c19d88c474e90f0bde0094"
+    },
+    {
+      "path": "app/assets/fonts/Geist-Medium.otf",
+      "sha1": "eb9414a144754eaa10d2484de2fb614e8df5a96e"
+    },
+    {
+      "path": "app/assets/fonts/Geist-Regular.otf",
+      "sha1": "69ee63b5bee5970d3c4d367128df324a884e9367"
+    },
+    {
+      "path": "app/assets/fonts/Geist-SemiBold.otf",
+      "sha1": "13ddb4246bb36b1f43c5cbbc26e042ea154f0eb6"
+    },
+    {
+      "path": "app/assets/fonts/Geist-Thin.otf",
+      "sha1": "301dbdd98d928d0c6c144758627d236b0cef77f9"
+    },
+    {
+      "path": "app/assets/fonts/Geist-UltraBlack.otf",
+      "sha1": "2979191f0cb96fed8dbbdda1098ae6e7e446a9bf"
+    },
+    {
+      "path": "app/assets/fonts/Geist-UltraLight.otf",
+      "sha1": "363aec78640d134f6eaa429b148b4a76c416323d"
+    },
+    {
+      "path": "app/assets/fonts/GeistVF.ttf",
+      "sha1": "cac9bd6cd726ad6bdc38965d971677da012048d5"
+    }
+  ]
+}

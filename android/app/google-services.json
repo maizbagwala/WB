@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "792512002911",
+    "project_id": "whatsbanned-d551e",
+    "storage_bucket": "whatsbanned-d551e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792512002911:android:e00a2bb5ae7b315df654ea",
+        "android_client_info": {
+          "package_name": "com.whatsbanned"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "792512002911-f1f35jplrloa0l5b8v271t90k5ph7dk3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.whatsbanned",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "792512002911-4m268fg92cd9b9hgf4ica4o3egk762ts.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhuxvcrxNY4Puf_2d3vY2rkmPxyzZbNOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "792512002911-4m268fg92cd9b9hgf4ica4o3egk762ts.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "792512002911-jblqr2jp4tuu1a3gen2b1bhnmsepg04l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.whatsbanneddemo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

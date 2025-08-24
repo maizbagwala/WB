@@ -1,0 +1,26 @@
+enum Routes {
+  Login = 'Login',
+  Signup = 'Signup',
+  ForgotPassword = 'ForgotPassword',
+  LoaderScreen = 'LoaderScreen',
+  Home = 'Home',
+  Profile = 'Profile',
+  EditProfile = 'EditProfile',
+  LinkSend = 'LinkSend',
+  Barcode = 'Barcode',
+  ScannedProduct = 'ScannedProduct',
+  ProductDetails = 'ProductDetails',
+  ProductList = 'ProductList',
+  ProductNotFound = 'ProductNotFound',
+  EnableFaceId = 'EnableFaceId',
+  TermsOfUse = 'TermsOfUse',
+  SearchProduct = 'SearchProduct',
+  ChangePassword = 'ChangePassword',
+  SelectSport = 'SelectSport',
+  WhatDoesMean = 'WhatDoesMean',
+  PharmaAssist = 'PharmaAssist',
+  AuthenticationRequired = 'AuthenticationRequired',
+  SavedSearches = 'SavedSearches',
+}
+
+export default Routes;
